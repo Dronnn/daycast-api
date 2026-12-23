@@ -27,3 +27,6 @@ dist/
 build/
 *.egg-info/
 *.egg
+
+# Working notes stay local
+docs/deploy.md

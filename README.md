@@ -95,7 +95,7 @@ daycast-api/
 ├── infra/                   # Caddyfile, launchd plists (API, tunnel, backup), backup scripts
 ├── scripts/                 # setup-mac.sh, deploy.sh
 ├── tests/                   # pytest tests
-├── docs/                    # deploy.md, changelog.md
+├── docs/                    # changelog.md
 ├── docker-compose.yml       # PostgreSQL for local development
 ├── Makefile                 # dev, test, lint, migrate, deploy-mac
 ├── pyproject.toml
@@ -138,7 +138,7 @@ make dev
 
 ## Setup (Production — Mac)
 
-See [docs/deploy.md](docs/deploy.md) for full instructions. In short:
+In short:
 
 ```bash
 # From dev machine — deploy to Mac
